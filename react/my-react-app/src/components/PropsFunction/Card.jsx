@@ -1,15 +1,7 @@
-import React from "react";
+import React from 'react'
 
-export default function Card({ userProps, onClickProps }) {
+export default function Card({children}) {
   return (
-    <div>
-      <button
-        onClick={() => {
-          onClickProps(userProps);
-        }}
-      >
-        클릭
-      </button>
-    </div>
-  );
+    <div>{children}</div>
+  )
 }
