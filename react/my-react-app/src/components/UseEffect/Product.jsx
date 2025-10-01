@@ -1,0 +1,8 @@
+export default function Product({product}) {
+  return
+  <div>
+    <p>{product["title"]}</p>
+    <p>{product["description"]}</p>
+    <hr />
+  </div>;
+}
