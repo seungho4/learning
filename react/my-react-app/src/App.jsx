@@ -1,8 +1,8 @@
-import MovieSearch from "./components/TMDB/MovieSearch"
+import Movielist from "./components/TMDB/MovieList"
 export default function App() {
   return (
     <div>
-      <MovieSearch></MovieSearch>
+      <Movielist></Movielist>
     </div>
   )
 }
