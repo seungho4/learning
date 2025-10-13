@@ -37,4 +37,10 @@
 8. (선택) 브랜치 삭제 `git branch -d <브랜치명>`
    - 추후 문제 발생 가능성 : 동일한 브랜치명을 못 사용한다는 문제
 
+   1. 상단 `Pull requests` 클릭
+   2. `New pull requests` 클릭
+   3. compare를 병합할 브랜치로 변경
+   4. `Create pull request` 클릭
+   5. 제목(title)과 설명(descri)
+
    
