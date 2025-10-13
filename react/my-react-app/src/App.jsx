@@ -1,8 +1,8 @@
-import React from 'react'
-import Container from './components/UseEffect/Container'
-  
+import Movielist from "./components/TMDB/MovieList"
 export default function App() {
   return (
-    <div>App</div>
+    <div>
+      <Movielist></Movielist>
+    </div>
   )
 }
