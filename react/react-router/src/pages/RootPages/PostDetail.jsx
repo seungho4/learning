@@ -2,10 +2,10 @@ import { useEffect } from "react"
 import { useParams } from "react-router-dom"
 
 export default function PostDetail() {
-  const { postId } = useParams()
+  const { id } = useParams()
   
   useEffect(() => {
     
-  },[postId])
-return <div>PostDetail</div>
+  },[id])
+return <div>PostDetail {id}</div>
 }
