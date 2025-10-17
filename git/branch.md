@@ -41,6 +41,7 @@
    2. `New pull requests` 클릭
    3. compare를 병합할 브랜치로 변경
    4. `Create pull request` 클릭
+
    5. 제목(title)과 설명(descri) 작성
    6. `Create pull request` 클릭
    7. 코드 검토(리뷰)

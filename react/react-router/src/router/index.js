@@ -4,7 +4,6 @@
 // 라우터 : 주소(URL)와 컴포넌트를 매핑
 import { createBrowserRouter } from "react-router-dom";
 
-// 레이아웃 컴포넌트 불러오기
 import RootLayout from "../layout/RootLayout";
 import AuthLayout from "../layout/AuthLayout.jsx";
 import DummyLayout from "../layout/DummyLayout.jsx";
